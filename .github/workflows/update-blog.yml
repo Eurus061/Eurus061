@@ -1,0 +1,46 @@
+name: Update Blog Posts
+
+on:
+  schedule:
+    - cron: '0 2 * * *'
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - '.github/workflows/update-blog.yml'
+      - 'scripts/update-blog-posts.mjs'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-blog-posts
+  cancel-in-progress: true
+
+jobs:
+  update-posts:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Sync latest articles from Jester Blog RSS
+        run: node scripts/update-blog-posts.mjs --readme README.md --max 5
+
+      - name: Commit and push if README changed
+        run: |
+          if git diff --quiet README.md; then
+            echo "README.md is already up to date."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git commit -m "chore: sync latest blog posts"
+          git push

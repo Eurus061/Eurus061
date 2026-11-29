@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 56" width="900" height="56" fill="none">
+  <style>
+    .mono { font-family: 'JetBrains Mono', 'Cascadia Mono', Consolas, ui-monospace, SFMono-Regular, Menlo, monospace; }
+  </style>
+  <rect x="0.75" y="0.75" width="898.5" height="54.5" rx="12" fill="#ffffff" stroke="#dfe6ee" stroke-width="1.5" />
+  <circle cx="24" cy="28" r="3.8" fill="#097960" />
+  <text x="38" y="32" class="mono" font-size="11.5" fill="#475569">JESTER LAB // STATIC-FIRST · ZERO-NOISE</text>
+  <text x="876" y="32" text-anchor="end" class="mono" font-size="11.5" fill="#596779">
+    <tspan fill="#097960" font-weight="600">blog.365hbgj.com</tspan>  ·  Stay curious. Keep investigating.
+  </text>
+</svg>

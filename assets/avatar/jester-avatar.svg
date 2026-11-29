@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" fill="none">
+  <defs>
+    <radialGradient id="avatar-glow" cx="50%" cy="18%" r="72%">
+      <stop offset="0%" stop-color="#38d9a9" stop-opacity="0.22" />
+      <stop offset="60%" stop-color="#38d9a9" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#0b0d10" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="avatar-grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="14" cy="14" r="1.5" fill="#1f2732" />
+    </pattern>
+  </defs>
+
+  <rect width="512" height="512" fill="#0b0d10" />
+  <rect width="512" height="512" fill="url(#avatar-grid)" opacity="0.75" />
+  <rect width="512" height="512" fill="url(#avatar-glow)" />
+
+  <!-- Circular-crop-safe outer reticle -->
+  <circle cx="256" cy="256" r="228" stroke="#242c36" stroke-width="2" />
+  <path
+    d="M 315 35.8 A 228 228 0 0 1 476.2 197"
+    stroke="#38d9a9"
+    stroke-width="3.5"
+    stroke-linecap="round"
+    opacity="0.75"
+  />
+  <path
+    d="M 197 476.2 A 228 228 0 0 1 35.8 315"
+    stroke="#38d9a9"
+    stroke-width="3.5"
+    stroke-linecap="round"
+    opacity="0.75"
+  />
+
+  <!-- Inner laboratory medallion -->
+  <circle cx="256" cy="256" r="196" fill="#11151b" stroke="#242c36" stroke-width="1.5" />
+
+  <!-- Optically centered J_ emblem -->
+  <path
+    d="M 250 161 V 295 C 250 326 225 351 194 351 C 175 351 159 342 149 327"
+    stroke="#f1f5f9"
+    stroke-width="32"
+    stroke-linecap="round"
+  />
+  <path
+    d="M 285 346 H 362"
+    stroke="#38d9a9"
+    stroke-width="32"
+    stroke-linecap="round"
+  />
+  <circle cx="324" cy="187" r="18" fill="#38d9a9" />
+</svg>
