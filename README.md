@@ -58,11 +58,11 @@
 ### // Latest from Jester Blog · 博客最新文章
 
 <!-- BLOG-POST-LIST:START -->
+- `2026-12-31` — [致2026](https://blog.365hbgj.com/articles/year-2026/)
 - `2026-10-27` — [云原生安全：从容器隔离到逃逸与权限扩散](https://blog.365hbgj.com/articles/cloud-native-container-escape-privilege-escalation/)
 - `2026-10-22` — [秋天](https://blog.365hbgj.com/articles/northern-autumn/)
 - `2026-10-19` — [网络安全秋招面经合集：传统安全与AI安全方向（持续更新）](https://blog.365hbgj.com/articles/cybersecurity-autumn-interviews/)
 - `2026-07-13` — [让大模型坐进主驾-C2模式智能渗透与云原生逃逸思路](https://blog.365hbgj.com/articles/research-loop/)
-- `2026-03-19` — [信息安全/网络安全实习凉经 （持续更新）](https://blog.365hbgj.com/articles/security-internship-interviews/)
 <!-- BLOG-POST-LIST:END -->
 
 <sub>Auto-synced daily via GitHub Actions from <a href="https://blog.365hbgj.com/rss.xml">blog.365hbgj.com/rss.xml</a> · <a href="https://blog.365hbgj.com/articles/">Browse all articles &rarr;</a></sub>
